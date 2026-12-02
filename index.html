@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>محمد علي خضور | Mohammad Ali Khaddour</title>
+<meta name="description" content="محمد علي خضور — مهندس معلوماتية (هندسة برمجيات) ومدرب كاراتيه محترف في اللاذقية. سجّل الآن في تدريب الكاراتيه أو دورات البرمجة والذكاء الاصطناعي.">
+<meta property="og:title" content="محمد علي خضور | Mohammad Ali Khaddour">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/images/portrait.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="spot" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="prog" id="prog" aria-hidden="true"></div>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="#top" aria-label="Mohammad Ali Khaddour">
+      <span class="brand-mark" dir="ltr">MKH</span>
+      <span class="brand-text" data-i="logo">محمد علي خضور</span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#about" data-i="navAbout">نبذة عني</a>
+      <a href="#achievements" data-i="navAch">الإنجازات والشهادات</a>
+      <a href="#courses" data-i="navCourses">الدورات والمهارات</a>
+      <a href="#karate-register" class="nav-pill" data-i="navKarate">سجّل بالكاراتيه</a>
+      <a href="#gallery" data-i="navGal">المعرض</a>
+      <a href="#contact" data-i="navContact">تواصل</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="tool-btn" id="langBtn" type="button" aria-label="Switch language">EN</button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+  <div class="drawer-panel">
+    <div class="drawer-head">
+      <strong data-i="logo">محمد علي خضور</strong>
+      <button class="lb-btn" id="closeDrawer" type="button" aria-label="Close">✕</button>
+    </div>
+    <a href="#about" data-i="navAbout">نبذة عني</a>
+    <a href="#achievements" data-i="navAch">الإنجازات والشهادات</a>
+    <a href="#courses" data-i="navCourses">الدورات والمهارات</a>
+    <a href="#karate-register" data-i="navKarate">سجّل بالكاراتيه</a>
+    <a href="#gallery" data-i="navGal">المعرض</a>
+    <a href="#contact" data-i="navContact">تواصل</a>
+  </div>
+</div>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div>
+      <div class="status-pill">
+        <span class="pulse-dot"></span>
+        <span data-i="heroStatus">اللاذقية، سوريا • التسجيل مفتوح لتدريب الكاراتيه</span>
+      </div>
+
+      <h1 id="heroTitle">محمد علي خضور</h1>
+
+      <div class="role-rotator" aria-live="polite">
+        <div class="role-track">
+          <span data-i="role1">مهندس معلوماتية — اختصاص هندسة برمجيات</span>
+          <span data-i="role2">مدرب كاراتيه محترف</span>
+          <span data-i="role3">مدرّب برمجة وذكاء اصطناعي وصانع محتوى</span>
+        </div>
+      </div>
+
+      <p class="hero-lead" data-i="heroLead">
+        أجمع بين دقة هندسة البرمجيات وتطوير تطبيقات الموبايل، وبين انضباط الكاراتيه وتأهيل الأبطال في اللاذقية؛ لبناء جيلٍ يجمع بين قوة العقل، المهارة التقنية، والروح الرياضية.
+      </p>
+
+      <div class="hero-tags">
+        <span class="mini-tag"><b>Flutter &amp; Dart</b> <span data-i="tagFlutter">90% • CodeX</span></span>
+        <span class="mini-tag"><b>Karate</b> <span data-i="tagKarate">بطولات 2026</span></span>
+        <span class="mini-tag"><b>English 89%</b> <span data-i="tagEng">لغة العصر</span></span>
+        <span class="mini-tag"><b>1.5K+</b> <span data-i="tagCreator">متابع على فيسبوك</span></span>
+      </div>
+
+      <div class="cta-row">
+        <a href="#karate-register" class="btn btn-primary" data-i="ctaKarate">سجّل الآن في تدريب الكاراتيه</a>
+        <a href="#achievements" class="btn btn-ghost" data-i="ctaAch">استعرض إنجازاتي وشهاداتي</a>
+      </div>
+    </div>
+
+    <div class="portrait-wrap">
+      <div class="portrait" id="portraitCard">
+        <div class="ring" aria-hidden="true"></div>
+        <div class="ring r2" aria-hidden="true"></div>
+        <img src="assets/images/portrait.jpg" width="640" height="640" fetchpriority="high" decoding="async" alt="محمد علي خضور — Mohammad Ali Khaddour">
+      </div>
+    </div>
+  </section>
+
+  <!-- KPI STRIP -->
+  <div class="kpi-strip rv">
+    <div class="kpi-card">
+      <div class="kpi-val">90%</div>
+      <div class="kpi-label" data-i="kpi1">شهادة Flutter &amp; Dart المعتمدة من CodeX (دفعة MBD 7)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-val">90 / 100</div>
+      <div class="kpi-label" data-i="kpi2">تقدير مشروع هندسة البرمجيات — كلية الهندسة المعلوماتية</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-val" data-i="kpi3Val">المركز الأول</div>
+      <div class="kpi-label" data-i="kpi3">بطولة المحافظة للكاراتيه 2026 (ذكور U12 وإناث U10)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-val">2</div>
+      <div class="kpi-label" data-i="kpi4">مراكز تدريب كاراتيه في اللاذقية (مركز الرياضة ونادي سارة)</div>
+    </div>
+  </div>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee-track" id="mqTrack"></div>
+  </div>
+
+  <!-- ABOUT & EXPERIENCE -->
+  <section id="about" class="rv">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow" data-i="aboutEyebrow">المسيرة والهوية المزدوجة</div>
+        <h2 class="sec-title" data-i="aboutTitle">نبذة عني والخبرات</h2>
+      </div>
+      <p class="sec-sub" data-i="aboutSub">
+        من قاعات كلية الهندسة المعلوماتية وأكاديميات البرمجة إلى بساط الكاراتيه وإعداد الناشئين للبطولات الرسمية.
+      </p>
+    </div>
+
+    <div class="about-grid">
+      <div class="glass-card about-story">
+        <p data-i="aboutP1">
+          أنا محمد علي خضور (23 عاماً)، مهندس معلوماتية متخصص في هندسة البرمجيات، ومدرب كاراتيه محترف في مدينة اللاذقية.
+        </p>
+        <p data-i="aboutP2">
+          أؤمن بأن التفوق في البرمجة والذكاء الاصطناعي يشترك مع الكاراتيه في نفس الركائز: الانضباط، الاستمرارية، وحل المشكلات بهدوء وتركيز. أعمل على تدريب اللاعبين الصغار والناشئين وتحضيرهم للبطولات، إلى جانب تقديم دورات البرمجة والذكاء الاصطناعي وتطوير تطبيقات الموبايل.
+        </p>
+
+        <div class="about-facts">
+          <div class="fact-box">
+            <span data-i="factLocL">الموقع</span>
+            <strong data-i="factLocV">اللاذقية، سوريا</strong>
+          </div>
+          <div class="fact-box">
+            <span data-i="factSpecL">الاختصاص الهندسي</span>
+            <strong data-i="factSpecV">هندسة البرمجيات ونظم المعلومات</strong>
+          </div>
+          <div class="fact-box">
+            <span data-i="factBeltL">التدريب الرياضي</span>
+            <strong data-i="factBeltV">مدرب كاراتيه محترف</strong>
+          </div>
+          <div class="fact-box">
+            <span data-i="factComL">الحضور الرقمي</span>
+            <strong data-i="factComV">صانع محتوى • +1.5K متابع</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-icon gold">🥋</div>
+          <div>
+            <h3 data-i="exp1T">مدرب كاراتيه — مركز الرياضة</h3>
+            <div class="tl-loc" data-i="exp1L">📍 الموقع: دوار الزراعة، اللاذقية</div>
+            <p data-i="exp1D">تدريب اللاعبين بمختلف الفئات، رفع الجاهزية البدنية والفنية، وتحضيرهم لبطولات المحافظة والجمهورية.</p>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-icon gold">🏅</div>
+          <div>
+            <h3 data-i="exp2T">مدرب كاراتيه — نادي سارة</h3>
+            <div class="tl-loc" data-i="exp2L">📍 الموقع: فرن عكاش العبارة، اللاذقية</div>
+            <p data-i="exp2D">تدريب الفئات العمرية الصغيرة، التأسيس الحركي السليم، وغرس الانضباط والثقة بالنفس منذ البداية.</p>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-icon">💻</div>
+          <div>
+            <h3 data-i="exp3T">مدرّب برمجة وذكاء اصطناعي — أكاديمية سكراتش</h3>
+            <div class="tl-loc" data-i="exp3L">📍 اللاذقية • Scratch Academy</div>
+            <p data-i="exp3D">تقديم دورات تأسيسية في البرمجة (Scratch، Python، C++، MIT App Inventor) مدمجة مع تطبيقات الذكاء الاصطناعي.</p>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-icon">🚀</div>
+          <div>
+            <h3 data-i="exp4T">المجتمع التقني والمبادرات الشبابية</h3>
+            <div class="tl-loc" data-i="exp4L">📍 الماراثون البرمجي للصغار واليافعين • LBD / RPC</div>
+            <p data-i="exp4D">مشاركة فعّالة وتوثيق للمسابقات البرمجية وتكريم الناشئين، إلى جانب الحضور في الفعاليات التقنية والمجتمعية.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS & CERTIFICATES -->
+  <section id="achievements" class="rv">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow" data-i="achEyebrow">سجل موثّق بالنتائج والشهادات</div>
+        <h2 class="sec-title" data-i="achTitle">الإنجازات والشهادات</h2>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="Filter achievements">
+        <button class="filter-btn active" data-ach-filter="all" type="button" data-i="fAll">الكل</button>
+        <button class="filter-btn" data-ach-filter="karate" type="button" data-i="fKarate">كاراتيه وبطولات</button>
+        <button class="filter-btn" data-ach-filter="tech" type="button" data-i="fTech">برمجة وشهادات</button>
+        <button class="filter-btn" data-ach-filter="academic" type="button" data-i="fAcad">تميّز أكاديمي ومجتمعي</button>
+      </div>
+    </div>
+
+    <div class="ach-grid" id="achGrid">
+      <!-- 1. Flutter & Dart Certificate -->
+      <article class="ach-card" data-cat="tech">
+        <div class="ach-top">
+          <span class="ach-badge" data-i="bTech">برمجة وتطوير</span>
+          <span class="ach-score">90%</span>
+        </div>
+        <h3 data-i="a1T">شهادة تطوير تطبيقات الموبايل (Flutter &amp; Dart)</h3>
+        <p data-i="a1D">إتمام برنامج تطوير تطبيقات الهواتف الذكية عبر Flutter &amp; Dart من CodeX بتقدير 90% ضمن دفعة MBD 7.</p>
+        <div class="ach-meta">
+          <span>CodeX</span>
+          <span>2026-11-16</span>
+          <code>CODEX-2026-FM24612</code>
+        </div>
+        <a class="proof-link" href="https://www.facebook.com/photo/?fbid=2014106023247699&set=pb.100039449634245.-2207520000" target="_blank" rel="noopener noreferrer" data-i="viewProof">عرض الشهادة على فيسبوك ↗</a>
+      </article>
+
+      <!-- 2. Provincial Karate 2026 -->
+      <article class="ach-card" data-cat="karate">
+        <div class="ach-top">
+          <span class="ach-badge gold" data-i="bKarate">كاراتيه</span>
+          <span class="ach-score" data-i="a2S">المركز 1</span>
+        </div>
+        <h3 data-i="a2T">بطولة المحافظة للكاراتيه 2026</h3>
+        <p data-i="a2D">تحقيق المركز الأول مع اللاعبين في فئتي الذكور تحت 12 سنة والإناث تحت 10 سنوات على مستوى المحافظة.</p>
+        <div class="ach-meta">
+          <span data-i="a2M1">ذكور U12</span>
+          <span data-i="a2M2">إناث U10</span>
+          <span>2026</span>
+        </div>
+      </article>
+
+      <!-- 3. University Software Engineering Project -->
+      <article class="ach-card" data-cat="academic tech">
+        <div class="ach-top">
+          <span class="ach-badge" data-i="bAcad">أكاديمي وهندسي</span>
+          <span class="ach-score">90/100</span>
+        </div>
+        <h3 data-i="a3T">مشروع هندسة البرمجيات الجامعي</h3>
+        <p data-i="a3D">تقدير ممتاز 90 من 100 في المشروع الفصلي بكلية الهندسة المعلوماتية — قسم البرمجيات ونظم المعلومات.</p>
+        <div class="ach-meta">
+          <span data-i="a3M1">كلية الهندسة المعلوماتية</span>
+          <span data-i="a3M2">هندسة البرمجيات</span>
+        </div>
+        <a class="proof-link" href="https://www.facebook.com/photo/?fbid=1937553490902953&set=pb.100039449634245.-2207520000" target="_blank" rel="noopener noreferrer" data-i="viewResult">عرض النتيجة على فيسبوك ↗</a>
+      </article>
+
+      <!-- 4. National Karate Championship 2026 -->
+      <article class="ach-card" data-cat="karate">
+        <div class="ach-top">
+          <span class="ach-badge gold" data-i="bKarate">كاراتيه</span>
+          <span class="ach-score" data-i="a4S">المركز 4</span>
+        </div>
+        <h3 data-i="a4T">بطولة الجمهورية للكاراتيه 2026 — اللاذقية</h3>
+        <p data-i="a4D">حقق مركز الرياضة المركز الرابع على الجمهورية في الترتيب العام كنادي في منافسات بطولة الجمهورية 2026 باللاذقية.</p>
+        <div class="ach-meta">
+          <span data-i="a4M1">مركز الرياضة — ترتيب عام كنادي</span>
+          <span data-i="a4M2">اللاذقية 2026</span>
+        </div>
+      </article>
+
+      <!-- 5. Black Belt & Belt Promotions -->
+      <article class="ach-card" data-cat="karate">
+        <div class="ach-top">
+          <span class="ach-badge gold" data-i="bKarate">كاراتيه</span>
+          <span class="ach-score">+</span>
+        </div>
+        <h3 data-i="a5T">البطولات السابقة وترفيع الأحزمة</h3>
+        <p data-i="a5D">سجل متواصل من الميداليات في البطولات السابقة، والإشراف المباشر على اختبارات وترفيع اللاعبين للأحزمة (الأصفر والأخضر وغيرها).</p>
+        <div class="ach-meta">
+          <span data-i="a5M1">ترفيع أحزمة</span>
+          <span data-i="a5M2">شهادات تقدير ومشاركة</span>
+        </div>
+      </article>
+
+      <!-- 6. Programming Marathon & LBD/RPC -->
+      <article class="ach-card" data-cat="tech academic">
+        <div class="ach-top">
+          <span class="ach-badge" data-i="bCom">مجتمع تقني</span>
+          <span class="ach-score">LBD/RPC</span>
+        </div>
+        <h3 data-i="a6T">الماراثون البرمجي للصغار واليافعين</h3>
+        <p data-i="a6D">مشاركة وتوثيق لفعاليات الماراثون البرمجي وتكريم المواهب الناشئة بالميداليات، مع حضور نشط في مجتمع LBD / RPC التقني.</p>
+        <div class="ach-meta">
+          <span data-i="a6M1">توجيه الناشئين</span>
+          <span data-i="a6M2">مجتمع تقني</span>
+        </div>
+        <a class="proof-link" href="https://www.facebook.com/share/1CtT2vqzKV/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" data-i="viewFb">زيارة الصفحة على فيسبوك ↗</a>
+      </article>
+
+      <!-- 7. Baccalaureate 2022 -->
+      <article class="ach-card" data-cat="academic">
+        <div class="ach-top">
+          <span class="ach-badge" data-i="bAcad">أكاديمي وهندسي</span>
+          <span class="ach-score">231 / 240</span>
+        </div>
+        <h3 data-i="a7T">تفوّق الشهادة الثانوية العلمية (2022)</h3>
+        <p data-i="a7D">تفوّق في الشهادة الثانوية العلمية (ثانوية الشهيد أنور قاسم باللاذقية) بمجموع 231 من 240.</p>
+        <div class="ach-meta">
+          <span data-i="a7M1">اللاذقية • 2022</span>
+          <span data-i="a7M2">أساس علمي متين</span>
+        </div>
+      </article>
+
+      <!-- 8. Lughat Al-Asr English Conversation -->
+      <article class="ach-card" data-cat="academic">
+        <div class="ach-top">
+          <span class="ach-badge" data-i="bLang">لغات ومحادثة</span>
+          <span class="ach-score">89%</span>
+        </div>
+        <h3 data-i="a8T">خريج معهد لغة العصر — قسم محادثة اللغة الإنجليزية</h3>
+        <p data-i="a8D">التخرج من معهد لغة العصر في قسم محادثة اللغة الإنجليزية بمعدل 89%، مما يعزز مهارات التواصل المهني والتقني باللغة الإنجليزية.</p>
+        <div class="ach-meta">
+          <span data-i="a8M1">معهد لغة العصر</span>
+          <span data-i="a8M2">محادثة لغة إنجليزية</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- COURSES & SKILLS -->
+  <section id="courses" class="rv">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow" data-i="crsEye">التدريب التقني والتطوير</div>
+        <h2 class="sec-title" data-i="crsTitle">الدورات والمهارات التقنية</h2>
+      </div>
+      <p class="sec-sub" data-i="crsSub">
+        برامج عملية مبسّطة ومحدّثة لتعليم البرمجة وتطبيقات الذكاء الاصطناعي للناشئين والطلاب.
+      </p>
+    </div>
+
+    <div class="courses-grid">
+      <div class="course-card">
+        <div class="course-head">
+          <div class="course-icon">⚡</div>
+          <div>
+            <h3 style="font-size:1.55rem" data-i="c1Title">البرمجة وتطوير التطبيقات</h3>
+            <span style="font-size:.86rem;color:var(--mt)" data-i="c1Sub">من التأسيس المنطقي حتى بناء تطبيقات حقيقية</span>
+          </div>
+        </div>
+        <div class="skill-chips">
+          <span class="skill-chip featured">Flutter &amp; Dart (CodeX 90%)</span>
+          <span class="skill-chip">Python</span>
+          <span class="skill-chip">C++</span>
+          <span class="skill-chip">MIT App Inventor</span>
+          <span class="skill-chip">Scratch</span>
+          <span class="skill-chip" data-i="progUnity">تطوير الألعاب باستخدام محرك Unity</span>
+          <span class="skill-chip" data-i="progSdlc">دورة حياة تطوير البرمجيات (SDLC)</span>
+          <span class="skill-chip" data-i="progUx">دراسة وتصميم تجربة المستخدم (UX)</span>
+        </div>
+        <div style="margin-top:auto;padding-top:.5rem">
+          <button type="button" class="btn btn-ghost quick-course-btn" data-course="برمجة وتطوير تطبيقات" data-i="c1Btn">استفسر عن دورات البرمجة</button>
+        </div>
+      </div>
+
+      <div class="course-card">
+        <div class="course-head">
+          <div class="course-icon gold">✨</div>
+          <div>
+            <h3 style="font-size:1.55rem" data-i="c2Title">الذكاء الاصطناعي وصناعة المحتوى</h3>
+            <span style="font-size:.86rem;color:var(--mt)" data-i="c2Sub">توظيف أدوات الذكاء الاصطناعي في التصميم والمونتاج وتصميم المواقع</span>
+          </div>
+        </div>
+        <div class="skill-chips">
+          <span class="skill-chip featured" data-i="ai1">صناعة المحتوى بالذكاء الاصطناعي</span>
+          <span class="skill-chip" data-i="ai2">تصميم الصور والفيديو</span>
+          <span class="skill-chip" data-i="ai3">المونتاج بالذكاء الاصطناعي</span>
+          <span class="skill-chip" data-i="ai4">تصميم مواقع بورتفوليو احترافية بالذكاء الاصطناعي</span>
+        </div>
+        <div style="margin-top:auto;padding-top:.5rem">
+          <button type="button" class="btn btn-ghost quick-course-btn" data-course="الذكاء الاصطناعي وصناعة المحتوى" data-i="c2Btn">استفسر عن دورات الذكاء الاصطناعي</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KARATE COACHING & PLAYER REGISTRATION -->
+  <section id="karate-register" class="karate-section rv">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow" data-i="krEye">تدريب الكاراتيه في اللاذقية</div>
+        <h2 class="sec-title" data-i="krTitle">تسجيل اللاعبين في الكاراتيه</h2>
+      </div>
+      <p class="sec-sub" data-i="krSub">
+        اختر المركز الأقرب إليك في اللاذقية وسجّل بيانات اللاعب لإرسال طلب التسجيل مباشرة عبر واتساب للمدرب محمد علي خضور.
+      </p>
+    </div>
+
+    <div class="karate-shell">
+      <!-- Two Interactive Location Cards -->
+      <div class="centers-grid" role="radiogroup" aria-label="Training centers">
+        <button type="button" class="center-card selected" data-center="riyada" aria-checked="true" role="radio">
+          <div class="center-top">
+            <span class="center-name" data-i="cRiyadaName">مركز الرياضة</span>
+            <span class="select-indicator" data-i="selectedLbl">المختار ✓</span>
+          </div>
+          <div class="center-loc" data-i="cRiyadaLoc">📍 الموقع: دوار الزراعة — اللاذقية</div>
+          <p class="center-desc" data-i="cRiyadaDesc">
+            تدريب اللاعبين بمختلف المستويات، تطوير المهارات القتالية والكاتا، وتحضير الأبطال لبطولات المحافظة والجمهورية.
+          </p>
+        </button>
+
+        <button type="button" class="center-card" data-center="sara" aria-checked="false" role="radio">
+          <div class="center-top">
+            <span class="center-name" data-i="cSaraName">نادي سارة</span>
+            <span class="select-indicator" data-i="selectLbl">اختر المركز</span>
+          </div>
+          <div class="center-loc" data-i="cSaraLoc">📍 الموقع: فرن عكاش العبارة — اللاذقية</div>
+          <p class="center-desc" data-i="cSaraDesc">
+            بيئة مثالية لتدريب الفئات العمرية الصغيرة والتأسيس الصحيح على قواعد الكاراتيه واللياقة والانضباط.
+          </p>
+        </button>
+      </div>
+
+      <!-- Registration Form + Live WhatsApp Preview -->
+      <div class="reg-grid">
+        <form class="reg-form" id="karateForm" novalidate>
+          <div class="field">
+            <label for="regName" data-i="lblPlayer">اسم اللاعب / اللاعبة الكامل *</label>
+            <input id="regName" type="text" required placeholder="مثال: كريم أحمد">
+          </div>
+
+          <div class="field">
+            <label for="regPhone" data-i="lblPhone">رقم الهاتف (أو ولي الأمر) *</label>
+            <input id="regPhone" type="tel" required placeholder="09XXXXXXXX">
+          </div>
+
+          <div class="field">
+            <label for="regCenter" data-i="lblCenter">مركز التدريب *</label>
+            <select id="regCenter">
+              <option value="riyada" data-i="optRiyada">مركز الرياضة — دوار الزراعة</option>
+              <option value="sara" data-i="optSara">نادي سارة — فرن عكاش العبارة</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="regAge" data-i="lblAge">الفئة العمرية</label>
+            <select id="regAge">
+              <option value="u10" data-i="ageU10">أطفال تحت 10 سنوات</option>
+              <option value="u12" data-i="ageU12">براعم (10 – 12 سنة)</option>
+              <option value="teen" data-i="ageTeen">ناشئين (13 – 17 سنة)</option>
+              <option value="adult" data-i="ageAdult">شباب وكبار (18+ سنة)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="regBelt" data-i="lblBelt">المستوى الحالي / الحزام</label>
+            <select id="regBelt">
+              <option value="beginner" data-i="beltBeg">مبتدئ (بدون حزام)</option>
+              <option value="white" data-i="beltW">حزام أبيض</option>
+              <option value="yellow" data-i="beltY">حزام أصفر</option>
+              <option value="green" data-i="beltG">حزام أخضر</option>
+              <option value="advanced" data-i="beltAdv">حزام أزرق أو أعلى</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="regGoal" data-i="lblGoal">الهدف من التدريب</label>
+            <select id="regGoal">
+              <option value="foundation" data-i="goalF">تأسيس ولياقة وانضباط</option>
+              <option value="belts" data-i="goalB">ترفيع أحزمة وتدرّج فني</option>
+              <option value="championships" data-i="goalC">تحضير للبطولات الرسمية</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label for="regNotes" data-i="lblNotes">ملاحظات إضافية (اختياري)</label>
+            <textarea id="regNotes" placeholder="أوقات مفضلة أو أي ملاحظات عن اللاعب..."></textarea>
+          </div>
+        </form>
+
+        <div class="preview-card">
+          <div class="preview-head">
+            <strong data-i="prevTitle">معاينة رسالة التسجيل</strong>
+            <span style="font-size:.78rem;color:var(--acc-bright)">WhatsApp</span>
+          </div>
+          <div class="preview-box" id="waPreview"></div>
+
+          <div class="reg-actions">
+            <button type="button" class="btn btn-primary" id="submitKarateBtn" data-i="btnSendReg">
+              إرسال طلب التسجيل عبر واتساب
+            </button>
+            <button type="button" class="btn btn-ghost" id="copyKarateBtn" data-i="btnCopyReg">
+              نسخ رسالة التسجيل
+            </button>
+          </div>
+          <div class="reg-status" id="regStatus" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="rv">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow" data-i="galEye">لحظات من التدريب والدورات</div>
+        <h2 class="sec-title" data-i="galTitle">معرض الصور</h2>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="Filter gallery">
+        <button class="filter-btn active" data-gal-filter="all" type="button" data-i="gAll">الكل (13)</button>
+        <button class="filter-btn" data-gal-filter="karate" type="button" data-i="gKarate">الكاراتيه</button>
+        <button class="filter-btn" data-gal-filter="coding" type="button" data-i="gCoding">البرمجة</button>
+        <button class="filter-btn" data-gal-filter="media" type="button" data-i="gMedia">الفيديوهات والريلز (6)</button>
+      </div>
+    </div>
+
+    <div class="gal-grid" id="galGrid">
+      <figure class="gal-item" data-gcat="karate" data-idx="0" tabindex="0">
+        <img src="assets/images/karate-certificates.jpg" width="800" height="667" loading="lazy" decoding="async" alt="يوم الشهادات في الكاراتيه">
+      </figure>
+      <figure class="gal-item" data-gcat="karate" data-idx="1" tabindex="0">
+        <img src="assets/images/karate-training.jpg" width="900" height="675" loading="lazy" decoding="async" alt="التدريب العملي للكاراتيه">
+      </figure>
+      <figure class="gal-item" data-gcat="karate" data-idx="2" tabindex="0">
+        <img src="assets/images/karate-belts.jpg" width="900" height="675" loading="lazy" decoding="async" alt="ترفيع الأحزمة في الكاراتيه">
+      </figure>
+      <figure class="gal-item" data-gcat="karate" data-idx="3" tabindex="0">
+        <img src="assets/images/karate-team.jpg" width="900" height="675" loading="lazy" decoding="async" alt="فريق الكاراتيه">
+      </figure>
+      <figure class="gal-item" data-gcat="coding" data-idx="4" tabindex="0">
+        <img src="assets/images/coding-course.jpg" width="900" height="750" loading="lazy" decoding="async" alt="دورة البرمجة">
+      </figure>
+      <figure class="gal-item" data-gcat="coding" data-idx="5" tabindex="0">
+        <img src="assets/images/coding-hall.jpg" width="900" height="411" loading="lazy" decoding="async" alt="قاعة تدريب البرمجة">
+      </figure>
+      <figure class="gal-item" data-gcat="coding" data-idx="6" tabindex="0">
+        <img src="assets/images/coding-lesson.jpg" width="900" height="750" loading="lazy" decoding="async" alt="درس برمجة">
+      </figure>
+    </div>
+
+    <div class="gal-embed-grid" id="galEmbedGrid">
+      <a class="media-poster-card" data-gcat="media" data-mtype="video" href="https://www.facebook.com/share/v/19Uv1ouhsE/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
+        <img class="media-poster-bg" src="assets/images/karate-training.jpg" width="900" height="675" loading="lazy" decoding="async" alt="فيديو #1">
+        <div class="media-poster-scrim" aria-hidden="true"></div>
+        <div class="media-poster-top">
+          <span class="embed-pill" data-i="kVideo">فيديو</span>
+          <span class="fb-badge">Facebook</span>
+        </div>
+        <div class="media-play-center" aria-hidden="true">▶</div>
+        <div class="media-poster-foot">
+          <span class="embed-title" data-i="v1T">فيديو #1</span>
+          <span class="watch-tag" data-i="watchMini">تشغيل على فيسبوك ↗</span>
+        </div>
+      </a>
+      <a class="media-poster-card" data-gcat="media" data-mtype="video" href="https://www.facebook.com/share/v/1Hn3m2W6ZA/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
+        <img class="media-poster-bg" src="assets/images/karate-team.jpg" width="900" height="675" loading="lazy" decoding="async" alt="فيديو #2">
+        <div class="media-poster-scrim" aria-hidden="true"></div>
+        <div class="media-poster-top">
+          <span class="embed-pill" data-i="kVideo">فيديو</span>
+          <span class="fb-badge">Facebook</span>
+        </div>
+        <div class="media-play-center" aria-hidden="true">▶</div>
+        <div class="media-poster-foot">
+          <span class="embed-title" data-i="v2T">فيديو #2</span>
+          <span class="watch-tag" data-i="watchMini">تشغيل على فيسبوك ↗</span>
+        </div>
+      </a>
+      <a class="media-poster-card" data-gcat="media" data-mtype="reel" href="https://www.facebook.com/share/r/1UZY17Jf4w/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
+        <img class="media-poster-bg" src="assets/images/karate-belts.jpg" width="900" height="675" loading="lazy" decoding="async" alt="ريلز مختار">
+        <div class="media-poster-scrim" aria-hidden="true"></div>
+        <div class="media-poster-top">
+          <span class="embed-pill" data-i="kReel">ريلز</span>
+          <span class="fb-badge">Facebook</span>
+        </div>
+        <div class="media-play-center" aria-hidden="true">▶</div>
+        <div class="media-poster-foot">
+          <span class="embed-title" data-i="v3T">ريلز مختار</span>
+          <span class="watch-tag" data-i="watchMini">تشغيل على فيسبوك ↗</span>
+        </div>
+      </a>
+      <a class="media-poster-card" data-gcat="media" data-mtype="post" href="https://www.facebook.com/share/p/1CngA2vPRh/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
+        <img class="media-poster-bg" src="assets/images/karate-certificates.jpg" width="800" height="667" loading="lazy" decoding="async" alt="منشور مصوّر">
+        <div class="media-poster-scrim" aria-hidden="true"></div>
+        <div class="media-poster-top">
+          <span class="embed-pill" data-i="kPost">صور</span>
+          <span class="fb-badge">Facebook</span>
+        </div>
+        <div class="media-play-center" aria-hidden="true">↗</div>
+        <div class="media-poster-foot">
+          <span class="embed-title" data-i="v4T">منشور مصوّر</span>
+          <span class="watch-tag" data-i="openPostMini">عرض على فيسبوك ↗</span>
+        </div>
+      </a>
+      <a class="media-poster-card" data-gcat="media" data-mtype="video" href="https://www.facebook.com/share/v/1Ca8uTUrcv/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
+        <img class="media-poster-bg" src="assets/images/coding-course.jpg" width="900" height="750" loading="lazy" decoding="async" alt="فيديو #3">
+        <div class="media-poster-scrim" aria-hidden="true"></div>
+        <div class="media-poster-top">
+          <span class="embed-pill" data-i="kVideo">فيديو</span>
+          <span class="fb-badge">Facebook</span>
+        </div>
+        <div class="media-play-center" aria-hidden="true">▶</div>
+        <div class="media-poster-foot">
+          <span class="embed-title" data-i="v5T">فيديو #3</span>
+          <span class="watch-tag" data-i="watchMini">تشغيل على فيسبوك ↗</span>
+        </div>
+      </a>
+      <a class="media-poster-card" data-gcat="media" data-mtype="video" href="https://www.facebook.com/share/v/1EHCoxDJr5/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
+        <img class="media-poster-bg" src="assets/images/coding-hall.jpg" width="900" height="411" loading="lazy" decoding="async" alt="فيديو #4">
+        <div class="media-poster-scrim" aria-hidden="true"></div>
+        <div class="media-poster-top">
+          <span class="embed-pill" data-i="kVideo">فيديو</span>
+          <span class="fb-badge">Facebook</span>
+        </div>
+        <div class="media-play-center" aria-hidden="true">▶</div>
+        <div class="media-poster-foot">
+          <span class="embed-title" data-i="v6T">فيديو #4</span>
+          <span class="watch-tag" data-i="watchMini">تشغيل على فيسبوك ↗</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="rv">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow" data-i="cntEye">تواصل مباشر</div>
+        <h2 class="sec-title" data-i="cntTitle">للتواصل والاستفسار</h2>
+      </div>
+      <p class="sec-sub" data-i="cntSub">
+        للتسجيل في الدورات البرمجية، الاستشارات التقنية، أو الاستفسار عن مواعيد تدريب الكاراتيه في اللاذقية.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="glass-card">
+        <h3 style="font-size:1.55rem;margin-bottom:.5rem" data-i="cntDirect">قنوات التواصل الرسمية</h3>
+        <p style="color:var(--mt);font-size:.94rem" data-i="cntDirectP">
+          يمكنك مراسلتي مباشرة عبر واتساب أو متابعة آخر الإنجازات والدورات عبر صفحتي على فيسبوك.
+        </p>
+
+        <div class="contact-links">
+          <div class="contact-row">
+            <div>
+              <strong data-i="waLbl">واتساب وهاتف</strong>
+              <span dir="ltr">+963 983 067 995 (0983067995)</span>
+            </div>
+            <button type="button" class="copy-mini" id="copyPhoneBtn" data-i="copyPhone">نسخ الرقم</button>
+          </div>
+
+          <a class="contact-row" href="https://wa.me/963983067995" target="_blank" rel="noopener noreferrer">
+            <div>
+              <strong data-i="waOpen">محادثة واتساب مباشرة</strong>
+              <span data-i="waOpenSub">رد سريع للاستفسار عن الكاراتيه والدورات</span>
+            </div>
+            <span style="color:var(--acc-bright);font-weight:700">↗</span>
+          </a>
+
+          <a class="contact-row" href="https://www.facebook.com/share/1CtT2vqzKV/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
+            <div>
+              <strong>Facebook — Mohammad Ali Khaddour</strong>
+              <span data-i="fbSub">صانع محتوى • +1.5K متابع • شهادات وفعاليات</span>
+            </div>
+            <span style="color:var(--gold);font-weight:700">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <form class="glass-card" id="contactForm" style="display:flex;flex-direction:column;gap:1rem">
+        <h3 style="font-size:1.55rem" data-i="msgBoxTitle">أرسل رسالة سريعة</h3>
+        <div class="field">
+          <label for="cName" data-i="cNameLbl">الاسم</label>
+          <input id="cName" type="text" required placeholder="اسمك الكامل">
+        </div>
+        <div class="field">
+          <label for="cMsg" data-i="cMsgLbl">رسالتك</label>
+          <textarea id="cMsg" required placeholder="اكتب استفسارك حول الدورات أو المشاريع البرمجية..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" data-i="cSendBtn">إرسال عبر واتساب</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-inner">
+    <span data-i="footText">© 2026 محمد علي خضور (Mohammad Ali Khaddour) — جميع الحقوق محفوظة</span>
+    <a href="#top" data-i="backTop">العودة للأعلى ↑</a>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <div class="lb-stage">
+    <img id="lbImg" src="" alt="">
+  </div>
+  <div class="lb-bar">
+    <div>
+      <strong id="lbCap" style="font-size:.95rem"></strong>
+      <span id="lbCount" style="font-size:.8rem;color:var(--gold);margin-inline-start:.65rem"></span>
+    </div>
+    <div class="lb-nav">
+      <button type="button" class="lb-btn" id="lbPrev" aria-label="Previous">‹</button>
+      <button type="button" class="lb-btn" id="lbNext" aria-label="Next">›</button>
+      <button type="button" class="lb-btn" id="lbClose" aria-label="Close">✕</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- NATIVE HTML5 VIDEO MODAL (for direct MP4 uploads if added later) -->
+<div class="cinema-modal" id="cinemaModal" aria-hidden="true">
+  <div class="cinema-stage">
+    <video id="cinemaVideo" controls playsinline></video>
+  </div>
+  <div class="cinema-bar">
+    <strong id="cinemaTitle" style="font-size:.98rem;color:var(--ink)"></strong>
+    <button type="button" class="lb-btn" id="cinemaClose" aria-label="Close">✕</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
